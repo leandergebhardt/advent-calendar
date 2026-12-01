@@ -278,7 +278,11 @@ export default {
 <style scoped>
 .game-container {
   margin: 0;
-  padding: 20px;
+  padding:
+    calc(20px + env(safe-area-inset-top))
+    calc(20px + env(safe-area-inset-right))
+    calc(32px + env(safe-area-inset-bottom))
+    calc(20px + env(safe-area-inset-left));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -347,7 +351,11 @@ canvas {
 
 @media (max-width: 768px) {
   .game-container {
-    padding: 10px;
+    padding:
+      calc(16px + env(safe-area-inset-top))
+      calc(16px + env(safe-area-inset-right))
+      calc(24px + env(safe-area-inset-bottom))
+      calc(16px + env(safe-area-inset-left));
   }
 
   .score {

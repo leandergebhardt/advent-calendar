@@ -338,12 +338,12 @@ canvas {
 
 .controls {
   position: absolute;
-  bottom: 30px;
+  bottom: calc(40px + env(safe-area-inset-bottom));
   left: 0;
   right: 0;
   display: flex;
   justify-content: space-between;
-  padding: 0 30px;
+  padding: 0 calc(30px + env(safe-area-inset-right)) 0 calc(30px + env(safe-area-inset-left));
   z-index: 10;
 }
 
@@ -365,6 +365,7 @@ canvas {
   justify-content: center;
   cursor: pointer;
   user-select: none;
+  touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -380,8 +381,8 @@ canvas {
   }
   
   .controls {
-    padding: 0 20px;
-    bottom: 20px;
+    padding: 0 calc(24px + env(safe-area-inset-right)) 0 calc(24px + env(safe-area-inset-left));
+    bottom: calc(32px + env(safe-area-inset-bottom));
   }
 }
 </style>

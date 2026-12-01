@@ -439,6 +439,7 @@ html, body {
 
 .controls {
   margin-top: 1.5rem;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
 }
 
 .pause-btn-mobile {

@@ -388,6 +388,11 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding:
+    calc(16px + env(safe-area-inset-top))
+    calc(16px + env(safe-area-inset-right))
+    calc(24px + env(safe-area-inset-bottom))
+    calc(16px + env(safe-area-inset-left));
   background: rgba(0, 0, 0, 0.5);
   z-index: 20;
 }
