@@ -300,9 +300,9 @@ canvas {
   transform: translate(-50%, -50%);
   padding:
     calc(16px + env(safe-area-inset-top))
-    calc(16px + env(safe-area-inset-right))
-    calc(24px + env(safe-area-inset-bottom))
-    calc(16px + env(safe-area-inset-left));
+    calc(24px + env(safe-area-inset-right))
+    calc(36px + env(safe-area-inset-bottom))
+    calc(24px + env(safe-area-inset-left));
   text-align: center;
   color: #fff;
   z-index: 10;

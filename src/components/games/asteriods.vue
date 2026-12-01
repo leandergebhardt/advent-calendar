@@ -338,12 +338,12 @@ canvas {
 
 .controls {
   position: absolute;
-  bottom: calc(40px + env(safe-area-inset-bottom));
+  bottom: calc(48px + env(safe-area-inset-bottom));
   left: 0;
   right: 0;
   display: flex;
   justify-content: space-between;
-  padding: 0 calc(30px + env(safe-area-inset-right)) 0 calc(30px + env(safe-area-inset-left));
+  padding: 0 calc(36px + env(safe-area-inset-right)) 0 calc(36px + env(safe-area-inset-left));
   z-index: 10;
 }
 
@@ -381,8 +381,8 @@ canvas {
   }
   
   .controls {
-    padding: 0 calc(24px + env(safe-area-inset-right)) 0 calc(24px + env(safe-area-inset-left));
-    bottom: calc(32px + env(safe-area-inset-bottom));
+    padding: 0 calc(32px + env(safe-area-inset-right)) 0 calc(32px + env(safe-area-inset-left));
+    bottom: calc(48px + env(safe-area-inset-bottom));
   }
 }
 </style>

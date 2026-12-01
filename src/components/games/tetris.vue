@@ -598,7 +598,11 @@ export default {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding: 0 10px calc(18px + env(safe-area-inset-bottom));
+  padding:
+    0
+    calc(14px + env(safe-area-inset-right))
+    calc(28px + env(safe-area-inset-bottom))
+    calc(14px + env(safe-area-inset-left));
 }
 
 .control-row {

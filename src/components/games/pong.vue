@@ -280,9 +280,9 @@ export default {
   margin: 0;
   padding:
     calc(20px + env(safe-area-inset-top))
-    calc(20px + env(safe-area-inset-right))
-    calc(32px + env(safe-area-inset-bottom))
-    calc(20px + env(safe-area-inset-left));
+    calc(24px + env(safe-area-inset-right))
+    calc(40px + env(safe-area-inset-bottom))
+    calc(24px + env(safe-area-inset-left));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -353,9 +353,9 @@ canvas {
   .game-container {
     padding:
       calc(16px + env(safe-area-inset-top))
-      calc(16px + env(safe-area-inset-right))
-      calc(24px + env(safe-area-inset-bottom))
-      calc(16px + env(safe-area-inset-left));
+      calc(24px + env(safe-area-inset-right))
+      calc(36px + env(safe-area-inset-bottom))
+      calc(24px + env(safe-area-inset-left));
   }
 
   .score {

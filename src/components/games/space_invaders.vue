@@ -389,9 +389,9 @@ canvas {
   justify-content: center;
   padding:
     calc(16px + env(safe-area-inset-top))
-    calc(16px + env(safe-area-inset-right))
-    calc(24px + env(safe-area-inset-bottom))
-    calc(16px + env(safe-area-inset-left));
+    calc(24px + env(safe-area-inset-right))
+    calc(36px + env(safe-area-inset-bottom))
+    calc(24px + env(safe-area-inset-left));
   background-color: rgba(15, 23, 42, 0.9);
   z-index: 20;
 }
